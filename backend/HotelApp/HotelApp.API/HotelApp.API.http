@@ -1,0 +1,6 @@
+@HotelApp.API_HostAddress = http://localhost:5121
+
+GET {{HotelApp.API_HostAddress}}/swagger/index.html
+Accept: application/json
+
+###
